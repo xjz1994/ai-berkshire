@@ -14,11 +14,13 @@
 
 > 📮 **仓库是全量框架，公众号是精选。** 真正值得深研的公司，加上报告之外我自己的判断与取舍，都在微信公众号「**复利炼丹炉**」——[扫码关注 ↓](#精选研究首发于公众号)
 
+> 🎓 **互动财报课程：[复利学堂 · 看懂一家公司](apps/financial-academy/)**。12 章、72 个知识点、48 道章节题与 24 道结业题，含互动实验、错题复习及出师门槛；源码、题库和本地运行说明均已入库。
+
 <!-- REPORTS-BANNER:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2406 份报告（含底稿）· 140 家公司 · 40 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-11-25。
+> 📊 全部 2299 份报告（含底稿）· 114 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-11-27。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -191,6 +193,7 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 | Skill | 用途 | 适合场景 |
 |-------|------|---------|
 | [`/investment-research`](skills/investment-research.md) | 四大师综合深度分析 | 对一家上市公司进行全方位投资研究 |
+| [`/investment-research-lite`](skills/investment-research-lite.md) | 四大师综合深度分析（精简版） | 流程同上、规则合并，token 约为原版一半 |
 | [`/company-valuation`](skills/company-valuation.md) | 公司内在价值与估值复核 | 腾讯等重点公司及美股七姐妹：现金流、SOTP、反向估值与可复算验证 |
 | [`/investment-team`](skills/investment-team.md) | 多Agent并行投研团队 | 4个Agent并行研究，最快速、最全面 |
 | [`/management-deep-dive`](skills/management-deep-dive.md) | 管理层纵深研究 | "买股票就是买人"——当管理层是核心变量时深挖 |
@@ -664,18 +667,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2406 份报告 · 140 家公司 · 40 个专题 · 更新至 2026-11-25
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2299 份报告 · 114 家公司 · 29 个专题 · 更新至 2026-11-27
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-11-25 | [银河娱乐（0027.HK）去劣筛选](reports/银河娱乐/银河娱乐-quality-screen-20261125.md) | 银河娱乐 |
-| 2026-11-25 | [美高梅中国（2282.HK）去劣筛选](reports/美高梅中国/美高梅中国-quality-screen-20261125.md) | 美高梅中国 |
-| 2026-11-25 | [汇丰控股（0005.HK）投资研究报告](reports/汇丰控股/汇丰控股-research-20261125.md) | 汇丰控股 |
-| 2026-11-25 | [汇丰控股（0005.HK）去劣筛选](reports/汇丰控股/汇丰控股-quality-screen-20261125.md) | 汇丰控股 |
-| 2026-11-25 | [广日股份(600894.SH) 投资研究报告](reports/广日股份/广日股份-research-20261125.md) | 广日股份 |
-| 2026-11-25 | [宁德时代（300750.SZ / 3750.HK）投资研究报告](reports/宁德时代/宁德时代-research-20261125.md) | 宁德时代 |
+| 2026-11-27 | [国常会资本市场表态与居民财富中的股票占比：国际对比与中国未来](reports/居民财富中的股票占比-国常会与中国展望-20261127.md) | 综合与横评 |
+| 2026-11-25 | [MiniMax 投资研究｜87.40 港元买到的，是多大的盈利机会？](reports/MINIMAX/MiniMax研究报告-20261125.md) | MiniMax |
+| 2026-11-22 | [英伟达投资研究：利润在顶点，创始人离场，账本还没交](reports/英伟达/英伟达-research-20261122.md) | 英伟达 |
+| 2026-11-22 | [快手（1024.HK）投资研究：主业转弱、价格接近净现金，观望并等两个检验点](reports/快手/快手-research-20261122.md) | 快手 |
+| 2026-11-21 | [英伟达十年后最差情景：路径、利润与检验指标](reports/英伟达/英伟达十年最差情景-20261121.md) | 英伟达 |
+| 2026-11-21 | [MiniMax 十年后最差情景：资本链、单位经济、应用层三条链同时走坏](reports/MINIMAX/MiniMax十年最差情景-20261121.md) | MiniMax |
 
 <!-- REPORTS-INDEX:END -->
 
@@ -757,3 +760,4 @@ MIT License
     <img alt="Star History Chart" src="assets/star-history.svg">
   </picture>
 </a>
+
