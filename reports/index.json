@@ -1,6 +1,6 @@
 {
-  "count": 2669,
-  "published": 2456,
+  "count": 2670,
+  "published": 2457,
   "drafts": 213,
   "reports": [
     {
@@ -30,6 +30,17 @@
       "path": "reports/平安集团/平安集团-research-20261201.md",
       "bucket": "公司",
       "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）投资研究 —— 四大师综合分析",
+      "path": "reports/小米/小米-research-20261201.md",
+      "bucket": "公司",
+      "group": "小米",
       "series": "",
       "type": "研究",
       "date": "2026-12-01",
