@@ -1,8 +1,19 @@
 {
-  "count": 2666,
-  "published": 2453,
+  "count": 2667,
+  "published": 2454,
   "drafts": 213,
   "reports": [
+    {
+      "title": "招商银行（600036.SH / 03968.HK）四大师框架投资研究报告",
+      "path": "reports/招商银行/招商银行-research-20261201.md",
+      "bucket": "公司",
+      "group": "招商银行",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "中国平安（601318.SH / 02318.HK）四大师框架投资研究",
       "path": "reports/平安集团/平安集团-research-20261201.md",
