@@ -1,8 +1,41 @@
 {
-  "count": 2663,
-  "published": 2450,
+  "count": 2666,
+  "published": 2453,
   "drafts": 213,
   "reports": [
+    {
+      "title": "中国平安（601318.SH / 02318.HK）四大师框架投资研究",
+      "path": "reports/平安集团/平安集团-research-20261201.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "国泰海通（601211.SH / 02611.HK）投资研究报告",
+      "path": "reports/国泰海通/国泰海通-research-20261201.md",
+      "bucket": "公司",
+      "group": "国泰海通",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国人寿（601628.SH / 2628.HK）投资研究报告",
+      "path": "reports/中国人寿/中国人寿-research-20261201.md",
+      "bucket": "公司",
+      "group": "中国人寿",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "网易追踪：回购在暴跌当天恢复，ADR 溢价归零，但反弹已吃掉一半赔率",
       "path": "reports/网易/网易-research-20261128.md",
