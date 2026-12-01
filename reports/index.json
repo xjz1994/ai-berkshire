@@ -1,8 +1,19 @@
 {
-  "count": 2668,
-  "published": 2455,
+  "count": 2669,
+  "published": 2456,
   "drafts": 213,
   "reports": [
+    {
+      "title": "腾讯控股（0700.HK）四大师框架投资研究",
+      "path": "reports/腾讯/腾讯-research-20261201.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "招商银行（600036.SH / 03968.HK）四大师框架投资研究报告",
       "path": "reports/招商银行/招商银行-research-20261201.md",
