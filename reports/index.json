@@ -1,6 +1,6 @@
 {
-  "count": 2667,
-  "published": 2454,
+  "count": 2668,
+  "published": 2455,
   "drafts": 213,
   "reports": [
     {
@@ -41,6 +41,17 @@
       "path": "reports/中国人寿/中国人寿-research-20261201.md",
       "bucket": "公司",
       "group": "中国人寿",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-01",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ / 01211.HK）四大师框架投资研究",
+      "path": "reports/BYD/BYD-research-20261201.md",
+      "bucket": "公司",
+      "group": "BYD",
       "series": "",
       "type": "研究",
       "date": "2026-12-01",
