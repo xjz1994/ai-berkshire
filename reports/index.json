@@ -1,6 +1,6 @@
 {
-  "count": 2672,
-  "published": 2459,
+  "count": 2675,
+  "published": 2462,
   "drafts": 213,
   "reports": [
     {
@@ -15,6 +15,28 @@
       "ticker": ""
     },
     {
+      "title": "华润万象生活（1209.HK）投资研究报告",
+      "path": "reports/华润万象生活/华润万象生活-research-20261207.md",
+      "bucket": "公司",
+      "group": "华润万象生活",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-07",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "美股 23/5 延长交易对港股腾讯、小米、比亚迪的影响",
+      "path": "reports/美股延长交易/美股延长交易-腾讯小米比亚迪影响-research-20261206.md",
+      "bucket": "专题",
+      "group": "美股延长交易",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-06",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "恒生科技指数扩容（30→50）对腾讯、小米、比亚迪的影响",
       "path": "reports/恒生科技/恒生科技扩容-腾讯小米比亚迪影响-research-20261205.md",
       "bucket": "专题",
@@ -22,6 +44,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-12-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）投资研究 —— 四大师综合分析",
+      "path": "reports/小米/小米-research-20261204.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-04",
       "date_source": "文件名",
       "ticker": ""
     },
