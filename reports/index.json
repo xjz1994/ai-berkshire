@@ -1,8 +1,19 @@
 {
-  "count": 2675,
-  "published": 2462,
+  "count": 2676,
+  "published": 2463,
   "drafts": 213,
   "reports": [
+    {
+      "title": "纪念币有投资价值吗？——三类纪念币的定价机制与推荐清单",
+      "path": "reports/黄金/纪念币-投资价值研究-20261207.md",
+      "bucket": "专题",
+      "group": "黄金",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-07",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
     {
       "title": "青岛啤酒（600600.SH / 00168.HK）四大师投研报告",
       "path": "reports/青岛啤酒/青岛啤酒-research-20261207.md",
