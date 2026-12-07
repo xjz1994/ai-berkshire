@@ -1,8 +1,30 @@
 {
-  "count": 2670,
-  "published": 2457,
+  "count": 2672,
+  "published": 2459,
   "drafts": 213,
   "reports": [
+    {
+      "title": "青岛啤酒（600600.SH / 00168.HK）四大师投研报告",
+      "path": "reports/青岛啤酒/青岛啤酒-research-20261207.md",
+      "bucket": "公司",
+      "group": "青岛啤酒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-07",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "恒生科技指数扩容（30→50）对腾讯、小米、比亚迪的影响",
+      "path": "reports/恒生科技/恒生科技扩容-腾讯小米比亚迪影响-research-20261205.md",
+      "bucket": "专题",
+      "group": "恒生科技",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-05",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "腾讯控股（0700.HK）四大师框架投资研究",
       "path": "reports/腾讯/腾讯-research-20261201.md",
