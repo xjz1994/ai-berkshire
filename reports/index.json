@@ -1,6 +1,6 @@
 {
-  "count": 2681,
-  "published": 2468,
+  "count": 2682,
+  "published": 2469,
   "drafts": 213,
   "reports": [
     {
@@ -21,6 +21,17 @@
       "group": "中国海油",
       "series": "",
       "type": "研究",
+      "date": "2026-12-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "三桶油 A 股对比研究：中国石油 · 中国海油 · 中国石化",
+      "path": "reports/三桶油A股对比-research-20261209.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "横评对比",
       "date": "2026-12-09",
       "date_source": "文件名",
       "ticker": ""
