@@ -1,11 +1,22 @@
 {
-  "count": 2679,
-  "published": 2466,
+  "count": 2680,
+  "published": 2467,
   "drafts": 213,
   "reports": [
     {
       "title": "中国海洋石油（CNOOC）投资研究报告（第六版·跟踪更新）",
       "path": "reports/中国海油/中国海油-research-20261209.md",
+      "bucket": "公司",
+      "group": "中国海油",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国海油（600938.SH）投资研究报告 —— A 股单市场版",
+      "path": "reports/中国海油/中国海油-A股-research-20261209.md",
       "bucket": "公司",
       "group": "中国海油",
       "series": "",
