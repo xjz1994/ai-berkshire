@@ -1,6 +1,6 @@
 {
-  "count": 2680,
-  "published": 2467,
+  "count": 2681,
+  "published": 2468,
   "drafts": 213,
   "reports": [
     {
@@ -22,6 +22,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-12-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "易方达中债3-5年国债指数(001512) → 易方达中债新综指LOF A(161119) 全部换仓可行性研究",
+      "path": "reports/基金对比/易方达中债-001512vs161119-research-20261208.md",
+      "bucket": "专题",
+      "group": "基金对比",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-08",
       "date_source": "文件名",
       "ticker": ""
     },
