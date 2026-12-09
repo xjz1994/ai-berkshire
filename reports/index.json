@@ -1,8 +1,30 @@
 {
-  "count": 2676,
-  "published": 2463,
+  "count": 2679,
+  "published": 2466,
   "drafts": 213,
   "reports": [
+    {
+      "title": "中国海洋石油（CNOOC）投资研究报告（第六版·跟踪更新）",
+      "path": "reports/中国海油/中国海油-research-20261209.md",
+      "bucket": "公司",
+      "group": "中国海油",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-09",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ / 01211.HK）四大师框架投资研究",
+      "path": "reports/BYD/BYD-research-20261208.md",
+      "bucket": "公司",
+      "group": "BYD",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-08",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "纪念币有投资价值吗？——三类纪念币的定价机制与推荐清单",
       "path": "reports/黄金/纪念币-投资价值研究-20261207.md",
@@ -19,6 +41,17 @@
       "path": "reports/青岛啤酒/青岛啤酒-research-20261207.md",
       "bucket": "公司",
       "group": "青岛啤酒",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-07",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "吉比特（603444.SH）投资研究报告",
+      "path": "reports/吉比特/吉比特-research-20261207.md",
+      "bucket": "公司",
+      "group": "吉比特",
       "series": "",
       "type": "研究",
       "date": "2026-12-07",
