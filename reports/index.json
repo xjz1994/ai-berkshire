@@ -1,8 +1,30 @@
 {
-  "count": 2682,
-  "published": 2469,
+  "count": 2684,
+  "published": 2471,
   "drafts": 213,
   "reports": [
+    {
+      "title": "雅戈尔（600177.SH）投资研究报告",
+      "path": "reports/雅戈尔/雅戈尔-research-20261210.md",
+      "bucket": "公司",
+      "group": "雅戈尔",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "招商证券 vs 国泰海通（只看 A 股）投资研究报告",
+      "path": "reports/招商证券-国泰海通-A股对比-research-20261210.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-10",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "中国海洋石油（CNOOC）投资研究报告（第六版·跟踪更新）",
       "path": "reports/中国海油/中国海油-research-20261209.md",
