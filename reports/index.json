@@ -1,6 +1,6 @@
 {
-  "count": 2689,
-  "published": 2476,
+  "count": 2690,
+  "published": 2477,
   "drafts": 213,
   "reports": [
     {
@@ -56,6 +56,17 @@
       "type": "横评对比",
       "date": "2026-12-11",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "京东集团研究：外卖停火兑现了，股价也刚好站到买入线上",
+      "path": "reports/京东/京东-research-20261211.md",
+      "bucket": "公司",
+      "group": "京东",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-11",
+      "date_source": "front-matter",
       "ticker": ""
     },
     {
