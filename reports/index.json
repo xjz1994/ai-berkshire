@@ -1,8 +1,63 @@
 {
-  "count": 2684,
-  "published": 2471,
+  "count": 2689,
+  "published": 2476,
   "drafts": 213,
   "reports": [
+    {
+      "title": "腾讯控股（0700.HK）四大师框架投资研究",
+      "path": "reports/腾讯/腾讯-research-20261213.md",
+      "bucket": "公司",
+      "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中证红利低波动指数（H30269）投资研究报告",
+      "path": "reports/红利低波指数/红利低波指数-research-20261213.md",
+      "bucket": "专题",
+      "group": "红利低波指数",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "小米集团-W（01810.HK）投资研究 —— 四大师综合分析",
+      "path": "reports/小米/小米-research-20261213.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "比亚迪（002594.SZ / 01211.HK）四大师框架投资研究",
+      "path": "reports/BYD/BYD-research-20261213.md",
+      "bucket": "公司",
+      "group": "BYD",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "场内债券指数基金替代研究：有没有费率更低、预期收益更高的 161119 替代品？",
+      "path": "reports/基金对比/场内债券基金-161119替代-research-20261211.md",
+      "bucket": "专题",
+      "group": "基金对比",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-11",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "雅戈尔（600177.SH）投资研究报告",
       "path": "reports/雅戈尔/雅戈尔-research-20261210.md",
