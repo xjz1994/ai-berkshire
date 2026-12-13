@@ -42,3 +42,6 @@ reports/portfolio-latest.md
 
 # 阅读站点构建产物（由 tools/build_site.py 生成）
 site/
+
+# 李大霄抖音文字稿抓取工程：7975 个文件 / 61MB 原始数据，只留本地
+/李大霄/
