@@ -1,6 +1,6 @@
 {
-  "count": 2690,
-  "published": 2477,
+  "count": 2693,
+  "published": 2480,
   "drafts": 213,
   "reports": [
     {
@@ -8,6 +8,17 @@
       "path": "reports/腾讯/腾讯-research-20261213.md",
       "bucket": "公司",
       "group": "腾讯",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "纳斯达克100 QDII 定投可行性研究：资产可以，渠道不行",
+      "path": "reports/纳斯达克100/纳斯达克100-research-20261213.md",
+      "bucket": "公司",
+      "group": "纳斯达克100",
       "series": "",
       "type": "研究",
       "date": "2026-12-13",
@@ -30,6 +41,28 @@
       "path": "reports/小米/小米-research-20261213.md",
       "bucket": "公司",
       "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "现在还有哪些值得买的红利基金或自由现金流？",
+      "path": "reports/基金对比/红利与自由现金流基金筛选-research-20261213.md",
+      "bucket": "专题",
+      "group": "基金对比",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-13",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "创业板指数投资研究报告",
+      "path": "reports/创业板指数/创业板指数-research-20261213.md",
+      "bucket": "专题",
+      "group": "创业板指数",
       "series": "",
       "type": "研究",
       "date": "2026-12-13",
