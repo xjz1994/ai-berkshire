@@ -20,7 +20,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2484 份报告（含底稿）· 154 家公司 · 45 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-14。
+> 📊 全部 2485 份报告（含底稿）· 154 家公司 · 45 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-14。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -667,7 +667,7 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2484 份报告 · 154 家公司 · 45 个专题 · 更新至 2026-12-14
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2485 份报告 · 154 家公司 · 45 个专题 · 更新至 2026-12-14
 
 最近更新：
 
