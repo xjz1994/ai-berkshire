@@ -1,13 +1,35 @@
 {
-  "count": 2701,
-  "published": 2488,
+  "count": 2703,
+  "published": 2490,
   "drafts": 213,
   "reports": [
+    {
+      "title": "紫金矿业（601899.SH / 02899.HK）投资研究报告",
+      "path": "reports/紫金矿业/紫金矿业-research-20261218.md",
+      "bucket": "公司",
+      "group": "紫金矿业",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "新华保险（601336.SH / 01336.HK）投资研究报告",
       "path": "reports/新华保险/新华保险-research-20261218.md",
       "bucket": "公司",
       "group": "新华保险",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "招商港口（001872.SZ / 201872.SZ；并表子公司 0144.HK）四大师投资研究报告",
+      "path": "reports/招商港口/招商港口-research-20261218.md",
+      "bucket": "公司",
+      "group": "招商港口",
       "series": "",
       "type": "研究",
       "date": "2026-12-18",
