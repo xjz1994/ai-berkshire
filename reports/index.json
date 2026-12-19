@@ -1,6 +1,6 @@
 {
-  "count": 2703,
-  "published": 2490,
+  "count": 2704,
+  "published": 2491,
   "drafts": 213,
   "reports": [
     {
@@ -33,6 +33,17 @@
       "series": "",
       "type": "研究",
       "date": "2026-12-18",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "汇丰控股（0005.HK）投资研究报告",
+      "path": "reports/汇丰控股/汇丰控股-research-20261216.md",
+      "bucket": "公司",
+      "group": "汇丰控股",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-16",
       "date_source": "文件名",
       "ticker": ""
     },
