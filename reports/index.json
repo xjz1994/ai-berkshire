@@ -1,6 +1,6 @@
 {
-  "count": 2708,
-  "published": 2495,
+  "count": 2709,
+  "published": 2496,
   "drafts": 213,
   "reports": [
     {
@@ -8,6 +8,17 @@
       "path": "reports/安琪酵母/安琪酵母-research-20261221.md",
       "bucket": "公司",
       "group": "安琪酵母",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国太保（601601.SH / 02601.HK）投资研究报告",
+      "path": "reports/中国太保/中国太保-research-20261221.md",
+      "bucket": "公司",
+      "group": "中国太保",
       "series": "",
       "type": "研究",
       "date": "2026-12-21",
