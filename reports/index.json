@@ -1,8 +1,52 @@
 {
-  "count": 2704,
-  "published": 2491,
+  "count": 2708,
+  "published": 2495,
   "drafts": 213,
   "reports": [
+    {
+      "title": "安琪酵母（600298.SH）投资研究报告",
+      "path": "reports/安琪酵母/安琪酵母-research-20261221.md",
+      "bucket": "公司",
+      "group": "安琪酵母",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股世界500强企业：去劣筛选与蓝筹白马低估区间（2026-12-21）",
+      "path": "reports/A股世界500强-蓝筹白马低估筛选-20261221.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-21",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "心动公司（2400.HK）投资研究报告",
+      "path": "reports/心动公司/心动公司-research-20261220.md",
+      "bucket": "公司",
+      "group": "心动公司",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国人寿（601628.SH / 2628.HK）投资研究报告（第2版·跟踪更新）",
+      "path": "reports/中国人寿/中国人寿-research-20261220.md",
+      "bucket": "公司",
+      "group": "中国人寿",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-20",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "紫金矿业（601899.SH / 02899.HK）投资研究报告",
       "path": "reports/紫金矿业/紫金矿业-research-20261218.md",
