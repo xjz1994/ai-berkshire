@@ -1,8 +1,30 @@
 {
-  "count": 2738,
-  "published": 2525,
+  "count": 2740,
+  "published": 2527,
   "drafts": 213,
   "reports": [
+    {
+      "title": "沪深300 蓝筹白马筛选（2026-12-23）",
+      "path": "reports/沪深300-蓝筹白马筛选-20261223.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-23",
+      "date_source": "front-matter",
+      "ticker": ""
+    },
+    {
+      "title": "巴菲特价值投资买入前 Checklist — 世界500强可买区间 5 家（2026-12-23）",
+      "path": "reports/多公司对比-checklist-20261223.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-23",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "世界500强：A股与H股港股通 去劣筛选（2026-12-22）",
       "path": "reports/世界500强-A股与H股港股通-去劣筛选-20261222.md",
