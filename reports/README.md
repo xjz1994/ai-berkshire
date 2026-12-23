@@ -4,7 +4,7 @@
 > 新增报告先 `git add`，再运行 `python3 tools/reports_index.py`，将报告与索引一并提交。
 > 只收录成品报告；证据、审计、复算、底稿等中间产物不在此列，完整清单见 `index.json`。
 
-**2497 份报告** · **158 家公司** · **45 个专题** · 最近更新 2026-12-22
+**2525 份报告** · **158 家公司** · **46 个专题** · 最近更新 2026-12-22
 
 [最近更新](#最近更新) · [按公司](#按公司) · [专题研究](#专题研究) · [大师研究](#大师研究) · [筛选池](#筛选池)
 
@@ -15,6 +15,9 @@
 | 日期 | 报告 | 归属 | 类型 |
 |------|------|------|------|
 | 2026-12-22 | [世界500强：A股与H股港股通 去劣筛选（2026-12-22）](世界500强-A股与H股港股通-去劣筛选-20261222.md) | 综合与横评 | 筛选 |
+| 2026-12-22 | [陕西煤业 — Income Investment（2026-12-22）](Income投资-20261222/陕西煤业-income-investment-20261222.md) | Income投资 | 研究 |
+| 2026-12-22 | [美的集团 — Income Investment（2026-12-22）](Income投资-20261222/美的集团-income-investment-20261222.md) | Income投资 | 研究 |
+| 2026-12-22 | [紫金矿业 — Income Investment（2026-12-22）](Income投资-20261222/紫金矿业-income-investment-20261222.md) | Income投资 | 研究 |
 | 2026-12-21 | [安琪酵母（600298.SH）投资研究报告](安琪酵母/安琪酵母-research-20261221.md) | 安琪酵母 | 研究 |
 | 2026-12-21 | [中国太保（601601.SH / 02601.HK）投资研究报告](中国太保/中国太保-research-20261221.md) | 中国太保 | 研究 |
 | 2026-12-21 | [A股世界500强企业：去劣筛选与蓝筹白马低估区间（2026-12-21）](A股世界500强-蓝筹白马低估筛选-20261221.md) | 综合与横评 | 筛选 |
@@ -51,9 +54,6 @@
 | 2026-12-01 | [腾讯控股（0700.HK）四大师框架投资研究](腾讯/腾讯-research-20261201.md) | 腾讯 | 研究 |
 | 2026-12-01 | [招商银行（600036.SH / 03968.HK）四大师框架投资研究报告](招商银行/招商银行-research-20261201.md) | 招商银行 | 研究 |
 | 2026-12-01 | [中国平安（601318.SH / 02318.HK）四大师框架投资研究](平安集团/平安集团-research-20261201.md) | 平安集团 | 研究 |
-| 2026-12-01 | [小米集团-W（01810.HK）投资研究 —— 四大师综合分析](小米/小米-research-20261201.md) | 小米 | 研究 |
-| 2026-12-01 | [国泰海通（601211.SH / 02611.HK）投资研究报告](国泰海通/国泰海通-research-20261201.md) | 国泰海通 | 研究 |
-| 2026-12-01 | [中国人寿（601628.SH / 2628.HK）投资研究报告](中国人寿/中国人寿-research-20261201.md) | 中国人寿 | 研究 |
 
 ---
 
@@ -2669,6 +2669,40 @@
 - `2026-06-05` [AI五层蛋糕第二层：5万亿的Nvidia不贵，7倍PE的SK海力士更便宜](AI产业研究/AI五层蛋糕-第二层芯片层深度研究-20260605.md) — 深度系列
 - `2026-06-05` [AI五层蛋糕第三层：7250亿美元砸下去，谁接住了？](AI产业研究/AI五层蛋糕第三层-基础设施层深度研究-20260605.md) — 深度系列
 - `2026-06-05` [AI五层蛋糕第一层：谁卡住了AI的电？](AI产业研究/AI五层蛋糕-第一层-能源层深度研究-20260605.md) — 深度系列
+
+</details>
+
+<details>
+<summary><b>Income投资</b> · 28 份 · 最近 2026-12-22</summary>
+
+- `2026-12-22` [陕西煤业 — Income Investment（2026-12-22）](Income投资-20261222/陕西煤业-income-investment-20261222.md) — 研究
+- `2026-12-22` [美的集团 — Income Investment（2026-12-22）](Income投资-20261222/美的集团-income-investment-20261222.md) — 研究
+- `2026-12-22` [紫金矿业 — Income Investment（2026-12-22）](Income投资-20261222/紫金矿业-income-investment-20261222.md) — 研究
+- `2026-12-22` [白云山 — Income Investment（2026-12-22）](Income投资-20261222/白云山-income-investment-20261222.md) — 研究
+- `2026-12-22` [海尔智家 — Income Investment（2026-12-22）](Income投资-20261222/海尔智家-income-investment-20261222.md) — 研究
+- `2026-12-22` [浦发银行 — Income Investment（2026-12-22）](Income投资-20261222/浦发银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [民生银行 — Income Investment（2026-12-22）](Income投资-20261222/民生银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [新华保险 — Income Investment（2026-12-22）](Income投资-20261222/新华保险-income-investment-20261222.md) — 研究
+- `2026-12-22` [招商银行 — Income Investment（2026-12-22）](Income投资-20261222/招商银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [建设银行 — Income Investment（2026-12-22）](Income投资-20261222/建设银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [工商银行 — Income Investment（2026-12-22）](Income投资-20261222/工商银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [宁德时代 — Income Investment（2026-12-22）](Income投资-20261222/宁德时代-income-investment-20261222.md) — 研究
+- `2026-12-22` [农业银行 — Income Investment（2026-12-22）](Income投资-20261222/农业银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [兴业银行 — Income Investment（2026-12-22）](Income投资-20261222/兴业银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [兖矿能源 — Income Investment（2026-12-22）](Income投资-20261222/兖矿能源-income-investment-20261222.md) — 研究
+- `2026-12-22` [保利发展 — Income Investment（2026-12-22）](Income投资-20261222/保利发展-income-investment-20261222.md) — 研究
+- `2026-12-22` [交通银行 — Income Investment（2026-12-22）](Income投资-20261222/交通银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [中远海控 — Income Investment（2026-12-22）](Income投资-20261222/中远海控-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国银行 — Income Investment（2026-12-22）](Income投资-20261222/中国银行-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国移动 — Income Investment（2026-12-22）](Income投资-20261222/中国移动-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国神华 — Income Investment（2026-12-22）](Income投资-20261222/中国神华-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国海油 — Income Investment（2026-12-22）](Income投资-20261222/中国海油-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国平安 — Income Investment（2026-12-22）](Income投资-20261222/中国平安-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国宏桥 — Income Investment（2026-12-22）](Income投资-20261222/中国宏桥-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国太保 — Income Investment（2026-12-22）](Income投资-20261222/中国太保-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国人寿 — Income Investment（2026-12-22）](Income投资-20261222/中国人寿-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国人保 — Income Investment（2026-12-22）](Income投资-20261222/中国人保-income-investment-20261222.md) — 研究
+- `2026-12-22` [中国中车 — Income Investment（2026-12-22）](Income投资-20261222/中国中车-income-investment-20261222.md) — 研究
 
 </details>
 
