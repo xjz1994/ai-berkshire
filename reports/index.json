@@ -1,8 +1,30 @@
 {
-  "count": 2740,
-  "published": 2527,
+  "count": 2742,
+  "published": 2529,
   "drafts": 213,
   "reports": [
+    {
+      "title": "港股通央企红利 ETF 场外基金投资研究报告",
+      "path": "reports/港股通央企红利ETF场外/港股通央企红利ETF场外-research-20261228.md",
+      "bucket": "专题",
+      "group": "港股通央企红利ETF场外",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "A股央企红利 vs 港股通央企红利：同一套央企，A股和港股哪边更划算？",
+      "path": "reports/基金对比/央企红利A股vs港股通-对比-20261228.md",
+      "bucket": "专题",
+      "group": "基金对比",
+      "series": "",
+      "type": "横评对比",
+      "date": "2026-12-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
     {
       "title": "沪深300 蓝筹白马筛选（2026-12-23）",
       "path": "reports/沪深300-蓝筹白马筛选-20261223.md",
