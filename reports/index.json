@@ -1,6 +1,6 @@
 {
-  "count": 2742,
-  "published": 2529,
+  "count": 2744,
+  "published": 2531,
   "drafts": 213,
   "reports": [
     {
@@ -15,6 +15,17 @@
       "ticker": ""
     },
     {
+      "title": "小米集团-W（01810.HK）投资研究 —— 四大师综合分析",
+      "path": "reports/小米/小米-research-20261228.md",
+      "bucket": "公司",
+      "group": "小米",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
       "title": "A股央企红利 vs 港股通央企红利：同一套央企，A股和港股哪边更划算？",
       "path": "reports/基金对比/央企红利A股vs港股通-对比-20261228.md",
       "bucket": "专题",
@@ -22,6 +33,17 @@
       "series": "",
       "type": "横评对比",
       "date": "2026-12-28",
+      "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "中国平安 H 股（02318.HK）四大师框架投资研究",
+      "path": "reports/平安集团/平安集团-research-20261225.md",
+      "bucket": "公司",
+      "group": "平安集团",
+      "series": "",
+      "type": "研究",
+      "date": "2026-12-25",
       "date_source": "文件名",
       "ticker": ""
     },
