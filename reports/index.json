@@ -1,6 +1,6 @@
 {
-  "count": 2745,
-  "published": 2532,
+  "count": 2746,
+  "published": 2533,
   "drafts": 213,
   "reports": [
     {
@@ -12,6 +12,17 @@
       "type": "研究",
       "date": "2026-12-28",
       "date_source": "文件名",
+      "ticker": ""
+    },
+    {
+      "title": "港股通央企国企：扣税后股息率 ≥4.5% 名单与买入排序",
+      "path": "reports/港股通央企国企-税后股息率筛选-20261228.md",
+      "bucket": "专题",
+      "group": "综合与横评",
+      "series": "",
+      "type": "筛选",
+      "date": "2026-12-28",
+      "date_source": "front-matter",
       "ticker": ""
     },
     {
